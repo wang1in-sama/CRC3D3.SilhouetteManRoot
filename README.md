@@ -8,6 +8,16 @@ CRC 3D 3 用 BepInEx プラグイン：男性キャラのシルエット表示�
 
 ---
 
+> ## ⚠️ 重要提示 / Important / 重要なお知らせ
+>
+> **中文：如果发现男根显示为黑色等材质异常，请尝试调高配置项 `OverlayOffset`（默认 0.001），一般调到 0.002～0.01 即可解决。**
+>
+> **English: If the man-root appears black or shows other material anomalies, try increasing the `OverlayOffset` config value (default 0.001). Raising it to around 0.002–0.01 usually fixes it.**
+>
+> **日本語：男根が黒く表示されるなどのマテリアル異常が発生した場合は、設定項目 `OverlayOffset` の値を大きくしてみてください（既定 0.001）。0.002～0.01 程度に上げると解消することがほとんどです。**
+
+---
+
 ## 中文
 
 ### 功能
@@ -37,7 +47,7 @@ CRC 3D 3 用 BepInEx プラグイン：男性キャラのシルエット表示�
 |---|---|---|
 | Enabled | true | 总开关；false 恢复原版行为 |
 | DebugLog | true | 诊断日志（识别 / 应用 / 还原），确认正常后建议关闭 |
-| OverlayOffset | 0.0003 | 叠加网格沿法线外扩的距离（0～0.02）；男根边缘出现深度闪烁时适当调大 |
+| OverlayOffset | 0.001 | 叠加网格沿法线外扩的距离（0～0.02）；男根为黑色等材质异常或边缘闪烁时调大 |
 
 ### 编译
 
@@ -84,7 +94,7 @@ CRC 3D 3 用 BepInEx プラグイン：男性キャラのシルエット表示�
 |---|---|---|
 | Enabled | true | 機能のオン / オフ。false で本来の動作に戻す |
 | DebugLog | true | 診断ログ。動作確認後は false を推奨 |
-| OverlayOffset | 0.0003 | オーバーレイ頂点の法線オフセット（0～0.02）。縁のちらつきが出る場合は大きくする |
+| OverlayOffset | 0.001 | オーバーレイ頂点の法線オフセット（0～0.02）。男根が黒くなるなどの異常や縁のちらつきが出る場合は大きくする |
 
 ### ビルド
 
@@ -125,7 +135,7 @@ Everything is restored automatically when the silhouette is turned off, and rebu
 |---|---|---|
 | Enabled | true | Master switch; false restores vanilla behavior |
 | DebugLog | true | Diagnostic logging; recommended to turn off once confirmed working |
-| OverlayOffset | 0.0003 | Normal-direction offset of the overlay (0–0.02); increase if edges flicker |
+| OverlayOffset | 0.001 | Normal-direction offset of the overlay (0–0.02); increase if the man-root appears black or edges flicker |
 
 ### Build
 

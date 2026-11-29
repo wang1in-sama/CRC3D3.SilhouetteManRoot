@@ -38,7 +38,7 @@ namespace CRC3D3.SilhouetteManRoot
     {
         public const string Guid = "crc3d3.silhouettemanroot";
         public const string Name = "CRC3D3 Silhouette ManRoot";
-        public const string Version = "1.2.0";
+        public const string Version = "1.2.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> Enabled;
@@ -54,7 +54,7 @@ namespace CRC3D3.SilhouetteManRoot
                 "男角色剪影显示时，仅让阴茎以正常材质渲染。设为 false 恢复原版行为。");
             DebugLog = Config.Bind("General", "DebugLog", true,
                 "输出识别/应用诊断日志（确认正常后可关闭）。");
-            OverlayOffset = Config.Bind("General", "OverlayOffset", 0.0003f,
+            OverlayOffset = Config.Bind("General", "OverlayOffset", 0.001f,
                 new ConfigDescription("叠加阴茎网格沿法线外扩的距离（防与剪影身体深度冲突）。",
                     new AcceptableValueRange<float>(0f, 0.02f)));
 
